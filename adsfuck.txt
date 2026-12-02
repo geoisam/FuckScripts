@@ -17,7 +17,7 @@ bing.com##li.b_algo:has(img[src*="th.bing.com/th?id="])
 bing.com##li.b_ans:has(#opal_serpftrcta),li.b_ans:has(.b_bza_pole_slug),li.b_ans.b_mop[data-partnertag]
 bing.com##li:has(.b_adSlug),li:has([class*="_adTA"])
 bing.com##.b_vfly,.b_bza_pole,.b_hPanel:has([class*="bingApp_"]),.sidebar:has(.ads_dwn),.cn_related_search_upsell_container
-bing.com###ads_banner,#sacs_win,#bgPro,#b_pole,#id_mobile,#suspenBar,#b_opalpers,#bnp_idh_fly,#bnp_ttc_div,#bnp_rich_div,#b_ims_bza_pole,#ev_talkbox_wrapper,#idCont [id*="id_qrcode"],#b_notificationContainer_bop
+bing.com##ul[data-partnertag],#ads_banner,#sacs_win,#b_topw,#bgPro,#b_pole,#id_mobile,#suspenBar,#b_opalpers,#bnp_idh_fly,#bnp_ttc_div,#bnp_rich_div,#b_ims_bza_pole,#ev_talkbox_wrapper,#idCont [id*="id_qrcode"],#b_notificationContainer_bop
 
 
 ! ------ 腾讯视频 ------
