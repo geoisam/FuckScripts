@@ -146,8 +146,10 @@
             })
 
             GM_addStyle(`
+ul[data-partnertag],
 #ads_banner,
 #sacs_win,
+#b_topw,
 #bgPro,
 #b_pole,
 #id_mobile,
@@ -198,7 +200,7 @@ li.b_algo:has(img[src*="th.bing.com/th?id="]),
             if (pjs.getValue("bing_Center")) {
                 if (!isMobile) {
                     GM_addStyle(`
-    #b_header { display: flex !important;flex-direction: column;align-items: center; }
+    #b_header, #b_content, #b_footer { display: flex !important;flex-direction: column;align-items: center; }
     #b_header .b_scopebar { margin: 10px auto !important; }
     #b_header #id_h { position: absolute; }
     #b_header #est_switch { margin:auto !important; }
