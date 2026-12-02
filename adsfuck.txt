@@ -1,0 +1,106 @@
+[Adblock Plus 2.0]
+! Title: AdsFuck
+! Version: 2026120218
+! Expires: 2 days
+! 👇👇过滤规则推荐👇👇
+! 基础广告过滤: https://easylist-downloads.adblockplus.org/easylist.txt
+! 大陆广告过滤: https://easylist-downloads.adblockplus.org/easylistchina.txt
+! Cookie通知过滤: https://secure.fanboy.co.nz/fanboy-cookiemonster.txt
+! 反广告拦截警告: https://easylist-downloads.adblockplus.org/antiadblockfilters.txt
+! 👆👆过滤规则推荐👆👆
+! Homepage: https://github.com/geoisam/FuckScripts
+! *** geoisam@qq.com ***
+
+
+! ------ 必应搜索 ------
+bing.com##li.b_algo:has(img[src*="th.bing.com/th?id="])
+bing.com##li.b_ans:has(#opal_serpftrcta),li.b_ans:has(.b_bza_pole_slug),li.b_ans.b_mop[data-partnertag]
+bing.com##li:has(.b_adSlug),li:has([class*="_adTA"])
+bing.com##.b_vfly,.b_bza_pole,.b_hPanel:has([class*="bingApp_"]),.sidebar:has(.ads_dwn),.cn_related_search_upsell_container
+bing.com###ads_banner,#sacs_win,#bgPro,#b_pole,#id_mobile,#suspenBar,#b_opalpers,#bnp_idh_fly,#bnp_ttc_div,#bnp_rich_div,#b_ims_bza_pole,#ev_talkbox_wrapper,#idCont [id*="id_qrcode"],#b_notificationContainer_bop
+
+
+! ------ 腾讯视频 ------
+v.qq.com,film.qq.com##[class$="_ad"],[class$="-ad"],[id^="ad_"],[id$="-ad"]
+v.qq.com,film.qq.com##[dt-eid="vip_ad_button"],[dt-params*="iwan_game"]
+v.qq.com,film.qq.com##.quick_games,.quick_app
+v.qq.com,film.qq.com##.link_vip.__open_vip_tv,.playlist-vip-section__vip
+v.qq.com,film.qq.com##[id*="iwan-"],a[href*="qqgame."],a[href*="iwan."],.video-banner:has([data-ckey*="qqgame.qq.com"]),.video-banner:has([data-ckey*="iwan.qq.com"])
+v.qq.com,film.qq.com##.video-card-wrap:has(.ad-flag),.focus-list__item:has(.poster-ad),.focus-title-wrap:has([class*="ad-"]),.video-card-module [dt-params*="ad_"],.video-focus[dt-params=""] .focus-img
+v.qq.com,film.qq.com##.client_download,.tip_download,.fixed_box,.vip_act,#channel-vip-popup,.player-comment-btn,.preview-mini-player
+v.qq.com,film.qq.com##iframe[data-src*="mall."],[class*="txp_full_screen_pause"],[data-role*="creative-player-pause"]
+v.qq.com,film.qq.com##.open-app.old-open,.vip-adv-wrapper,.bottom-wrapper,.at-app-banner
+v.qq.com#%#//scriptlet("set-constant", "CreativePlayerwebPlugin.AD_EVENT.AD_LOAD_START", "")
+v.qq.com#%#//scriptlet("set-constant", "CreativePlayerwebPlugin.AD_EVENT.AD_DESTROY", "")
+qq.com#%#//scriptlet('json-prune', 'ads')
+v.qq.com##+js(no-fetch-if, /(beacon|trace)\.qq\.com/)
+||pgdt.gtimg.cn^$image
+||beacon.qq.com^$ping
+||trace.qq.com^$image,ping
+||beacon.cdn.qq.com/*/beacon_web.min.js
+||v.qq.com/pwa-sw.js
+||v.qq.com/cache/wuji/object^$script
+||v.qq.com/thumbplayer-offline-log.html
+||mall.video.qq.com/m/activity/h5/$subdocument
+||mark.l.qq.com/fcgi-bin/get_video_mark_all?$script
+||vfiles.gtimg.cn/tvideo/js/new_ping_video.js
+||video.qq.com/getlogo
+
+! ------ 优酷 ------
+youku.com##.cardContentVip,#playerMouseWheel,.kui-watermark-0,.kui-vipentrance-member-control-container
+m.youku.com##.clipboard.h5-detail-guide,.clipboard.h5-detail-vip-guide,.callEnd_box
+youku.com#%#//scriptlet("set-constant", "Object.prototype._adData", "emptyObj")
+youku.com#%#//scriptlet("set-constant", "Object.prototype.adData", "emptyObj")
+youku.com#%#//scriptlet("adjust-setTimeout", "", "", "0.02")
+||acg.youku.com/webfile/$image
+||youku.com/adm-creative-manage/$image
+||ott.cibntv.net/youku/$media
+
+! ------ 爱奇艺 ------
+iqiyi.com##[class$="_ad"],[class^="ad-"],[class$="-ad"]
+iqiyi.com##img[src*="watermark"]
+iqiyi.com###marketing_bk,#bottom_banner_ad_bk,#games_bk,#btn_gameBtn,#meta_info_bk [class*="meta_loginTips"],#video [class*="webHead_playInClient"],[class*="pages_side"] li:has(i[style*=".png"]),a:has(.ad-item-proxy)
+iqiyi.com###list a[href*="ads.game.iqiyi.com"],#list a[href*="shouyou.xy.com"],#list a[href*="rxcq.4366pk.com"],#list a[href*="wy.668wan.com"],#list a[href*="wy.602.com"]
+iqiyi.com##[class*="flex-resp_cardRespItem"]:has(a[href*="ads.game.iqiyi.com"]),[class*="flex-resp_cardRespItem"]:has(a[href*="shouyou.xy.com"]),[class*="flex-resp_cardRespItem"]:has(a[href*="rxcq.4366pk.com"]),[class*="flex-resp_cardRespItem"]:has(a[href*="wy.668wan.com"]),[class*="flex-resp_cardRespItem"]:has(a[href*="wy.602.com"])
+iqiyi.com##[class*="film-feed_filmFeed"]:has(a[href*="ads.game.iqiyi.com"]),[class*="film-feed_filmFeed"]:has(a[href*="shouyou.xy.com"]),[class*="film-feed_filmFeed"]:has(a[href*="rxcq.4366pk.com"]),[class*="film-feed_filmFeed"]:has(a[href*="wy.668wan.com"]),[class*="film-feed_filmFeed"]:has(a[href*="wy.602.com"])
+iqiyi.com##[class*="flex-resp_cardRespRows"]:has(img[src*="ad.svg"])
+iqiyi.com##[class*="comp-funcs_simpleWrap"] div[id*="game"]
+m.iqiyi.com##.m-iqyGuide-layer,#home_tongyong,.m-box[name="m-recList"],#player_bottom,.m-iqylink-diversion,[class^="ChannelHomeBanner_"],.m-iqiyi-common-banner
+iqiyi.com#%#//scriptlet('set-constant', 'QiyiPlayerProphetData.a.data.showResponse.slots', 'emptyObj')
+iqiyi.com#%#//scriptlet("set-constant", "Object.prototype.blackscreenDuration", "1")
+static.g.iqiyi.com
+apisgame.iqiyi.com
+
+! ------ 芒果TV ------
+mgtv.com###sideFloatbtn,.rightnav .openvip,.proright .m-search-source,.vip-button.vip-button-padding,.sidebar-download
+m.mgtv.com##.ReactModalPortal,[class*="OpenApp"],.open-app-popup,.ht.mgui-btn.mgui-btn-nowelt,.mg-down-btn,.m-vip-list,.m-vip-list + div,.vip-popover
+||da.mgtv.com^$image
+||video.da.mgtv.com/$media
+
+! ------ APKMirror ------
+apkmirror.com##.ezo_ad,#bottom-slider,[class*="ains-apkm_"]:has(a.advertisement-text),.tab-content .t-height:has(#downloadCountdownBar)
+apkmirror.com#$#a.accent_bg.downloadButton { pointer-events: auto !important;background-color: #4ab367 !important; }
+apkmirror.com#$#a.accent_bg.downloadButton:hover { cursor: pointer !important; }
+
+! ------ 蓝奏云 ------
+lanzn.com,lanpv.com,lanpw.com,lanzov.com,lanzoub.com,lanzouc.com,lanzoue.com,lanzouf.com,lanzoug.com,lanzouh.com,lanzoui.com,lanzouj.com,lanzouk.com,lanzoul.com,lanzoum.com,lanzouo.com,lanzoup.com,lanzouq.com,lanzout.com,lanzouu.com,lanzouv.com,lanzouw.com,lanzoux.com,lanzouy.com##a[style*="image"][style*="block"],.s_ad,#adpost
+||statics.woozooo.com/assets/img/clipboard.min.js$script
+||umini.shujupie.com/web_logs
+
+! ------ 18+ ------
+||googletagmanager.com^
+||google-analytics.com^
+||mc.yandex.ru^
+||cloudflareinsights.com^
+||hm.baidu.com^
+||static-mozai.4gtv.tv^
+||mimg.0c1q0l.cn^
+||cnzz.com^
+/ai/common/*.js$script
+/js*/web_tracker_v*.js$script
+/js*/web-sdk-v*.js$script
+/js*/*domain*.js$script
+/*report*.js^
+/*report*.php^
+/*report*.json^
+/eventtracking/*
