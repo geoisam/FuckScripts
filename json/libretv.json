@@ -1,0 +1,107 @@
+{
+  "name": "LibreTV-SourceList",
+  "version": 2,
+  "exportedAt": 1958966092666,
+  "sources": [
+    {
+      "name": "暴风",
+      "url": "https://apibfzy.com/api.php/provide/vod/from/bfzym3u8",
+      "isAdult": false
+    },
+    {
+      "name": "非凡",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8",
+      "isAdult": false
+    },
+    {
+      "name": "如意",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod/from/rym3u8",
+      "isAdult": false
+    },
+    {
+      "name": "天堂",
+      "url": "https://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8",
+      "isAdult": false
+    },
+    {
+      "name": "优质",
+      "url": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "isAdult": false
+    },
+    {
+      "name": "360",
+      "url": "https://360zy.com/api.php/provide/vod/from/360m3u8",
+      "isAdult": false
+    },
+    {
+      "name": "虎牙",
+      "url": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "isAdult": false
+    },
+    {
+      "name": "百度",
+      "url": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8",
+      "isAdult": false
+    },
+    {
+      "name": "光速",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
+      "isAdult": false
+    },
+    {
+      "name": "金鹰",
+      "url": "https://jyzyapi.com/provide/vod/from/jinyingm3u8",
+      "isAdult": false
+    },
+    {
+      "name": "极速",
+      "url": "https://jszyapi.com/api.php/provide/vod/from/jsm3u8",
+      "isAdult": false
+    },
+    {
+      "name": "魔都",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod/from/modum3u8",
+      "isAdult": false
+    },
+    {
+      "name": "U酷",
+      "url": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8",
+      "isAdult": false
+    },
+    {
+      "name": "红牛",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+      "isAdult": false
+    },
+    {
+      "name": "豪华",
+      "url": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8",
+      "isAdult": false
+    },
+    {
+      "name": "速播",
+      "url": "https://subocj.com/api.php/provide/vod/from/subm3u8",
+      "isAdult": false
+    },
+    {
+      "name": "iKun",
+      "url": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8",
+      "isAdult": false
+    },
+    {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "isAdult": false
+    }
+  ],
+  "liveSources": [
+    {
+      "name": "LIVE",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt"
+    },
+    {
+      "name": "IPTV",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/Wirili/IPTV/main/live.txt"
+    }
+  ]
+}
